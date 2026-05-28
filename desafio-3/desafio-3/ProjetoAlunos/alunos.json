@@ -1,0 +1,38 @@
+
+[
+  {
+    "nome": "João Silva",
+    "idade": 17,
+    "curso": "Informática",
+    "cidade": "Sapucaia do Sul",
+    "email": "joao@email.com"
+  },
+  {
+    "nome": "Maria Souza",
+    "idade": 18,
+    "curso": "Design",
+    "cidade": "Porto Alegre",
+    "email": "maria@email.com"
+  },
+  {
+    "nome": "Carlos Lima",
+    "idade": 16,
+    "curso": "Administração",
+    "cidade": "Canoas",
+    "email": "carlos@email.com"
+  },
+  {
+    "nome": "Ana Costa",
+    "idade": 19,
+    "curso": "Programação",
+    "cidade": "Novo Hamburgo",
+    "email": "ana@email.com"
+  },
+  {
+    "nome": "Pedro Rocha",
+    "idade": 20,
+    "curso": "Banco de Dados",
+    "cidade": "Esteio",
+    "email": "pedro@email.com"
+  }
+]
